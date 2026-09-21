@@ -54,7 +54,7 @@ const PricingSection = () => {
               <h3 className="font-display text-3xl font-bold text-foreground mb-4">{tier.label}</h3>
               <div className="flex items-end gap-2 mb-2">
                 <span className="font-display text-6xl sm:text-7xl font-bold text-foreground">
-                  ₦20k
+                  {tier.priceLabel}
                 </span>
                 <span className="text-muted-foreground mb-3 text-lg">/month</span>
               </div>
@@ -91,7 +91,7 @@ const PricingSection = () => {
                 className="h-13 flex-1 text-base font-bold rounded-full hover:border-primary/40"
                 onClick={() => navigate(`/smartbooks/pricing?plan=${tier.key}`)}
               >
-                Subscribe at ₦20k/mo
+                {`Subscribe at ${tier.priceLabel}/mo`}
               </Button>
             </div>
 

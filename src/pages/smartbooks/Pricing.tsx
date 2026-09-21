@@ -129,7 +129,7 @@ export default function Pricing() {
             <h2 className="font-display text-2xl font-bold text-foreground mb-4">SmartBooks</h2>
 
             <div className="flex items-end gap-2 mb-2">
-              <span className="font-display text-6xl font-bold text-foreground">₦20k</span>
+              <span className="font-display text-6xl font-bold text-foreground">{tier.priceLabel}</span>
               <span className="text-muted-foreground mb-3 text-lg">/month</span>
             </div>
             <p className="text-sm text-muted-foreground mb-8 leading-relaxed">{tier.summary}</p>
@@ -159,7 +159,7 @@ export default function Pricing() {
                 onClick={handleSubscribe}
                 disabled={loadingAction !== null}
               >
-                {loadingAction === "subscribe" ? "Processing..." : "Subscribe at ₦20k/mo"}
+                {loadingAction === "subscribe" ? "Processing..." : `Subscribe at ${tier.priceLabel}/mo`}
               </Button>
             </div>
 

@@ -24,7 +24,7 @@ const PrivacyPolicy = () => {
       body: [
         `We collect information that you provide directly to us, including:`,
         `Account Information: business name, email address, phone number, password, and billing details when you register for SmartBooks.`,
-        `Business Data: customer records, invoices, expenses, inventory items, and store products that you create or upload.`,
+        `Business Data: customer records, invoices, expenses, and inventory items that you create or upload.`,
         `Transaction Data: payment information processed via Paystack. We do not store your full card details — these are handled securely by our payment processor.`,
         `Communication Data: messages, support tickets, or inquiries you send to us.`,
         `We also collect technical data automatically, such as IP address, browser type, device information, and usage analytics via cookies and similar technologies.`,
@@ -34,8 +34,8 @@ const PrivacyPolicy = () => {
       title: "3. How We Use Your Information",
       body: [
         `We use the information we collect to:`,
-        `Provide, operate, and maintain our Services (including invoicing, expense tracking, CRM, inventory, and storefront tools).`,
-        `Process payments and manage subscriptions (Starter, Growth, Premium plans).`,
+        `Provide, operate, and maintain our Services (including invoicing, expense tracking, CRM, and inventory tools).`,
+        `Process payments and manage your subscription.`,
         `Send transactional emails, invoices, and account notifications.`,
         `Improve and personalize your experience on SmartBooks.`,
         `Respond to your support requests and inquiries.`,

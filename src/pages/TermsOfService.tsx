@@ -27,7 +27,6 @@ const TermsOfService = () => {
         `Expense management and reporting`,
         `Customer relationship management (CRM)`,
         `Inventory and stock tracking`,
-        `Online storefront creation and order management`,
         `Business analytics and reporting`,
         `We reserve the right to modify, suspend, or discontinue any part of the Services at any time with reasonable notice.`,
       ],
