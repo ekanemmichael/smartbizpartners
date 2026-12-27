@@ -42,7 +42,6 @@ Paystack integration for store checkout and subscription billing.
 | UI | shadcn/ui, Tailwind CSS, Framer Motion |
 | Backend | Supabase (PostgreSQL, Auth, Storage, Edge Functions) |
 | Payments | Paystack |
-| Deployment | Lovable → GitHub → smartbiz.team |
 
 ---
 
@@ -72,18 +71,6 @@ You'll need a Supabase project with the schema from `supabase/combined_migration
 - `process-email-queue` — Email sending
 
 Required Supabase secrets: `paystack_API_KEY`, `LOVABLE_API_KEY`
-
----
-
-## Deployment
-
-Pushing to the `main` branch on GitHub triggers an automatic redeploy on Lovable → smartbiz.team.
-
-```bash
-git add .
-git commit -m "your message"
-git push origin main
-```
 
 ---
 
